@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background-color: #000201;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+
+#presentacion{
+  font-size: 200%;
+    text-align: center;
+    text-wrap: balance;
+    
+}
+
+.contenido_mio{
+
+    text-align: center;
+    text-wrap: balance
+} 
+
+.seccion{
+  font-size: 200%;
+}
+
+ 
+#onepiece{
+width: 50%;
+height:auto;
+} 
+
+
+
+#tabla {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.prominente{
+  font-size: 300%;
+}
+
+
